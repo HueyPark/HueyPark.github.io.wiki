@@ -1,1 +1,1 @@
-Welcome to the HueyPark.github.io wiki!
+* [팀을 이끄는 방법](https://github.com/HueyPark/HueyPark.github.io/wiki/How-to-lead-a-team)
